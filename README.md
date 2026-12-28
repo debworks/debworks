@@ -1,0 +1,102 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Debasisha Pattanayak — Software Engineer, Technology Entrepreneur, Founder" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-16%2B%20Years-0B1220?style=flat-square&labelColor=111B2E&color=2563EB" alt="16+ Years Experience" />
+  <img src="https://img.shields.io/badge/CreateAgile%20Software%20LLP-Founder%20%26%20CEO-0B1220?style=flat-square&labelColor=111B2E&color=3B82F6" alt="Founder and CEO of CreateAgile Software LLP" />
+  <img src="https://img.shields.io/badge/DevCreations-Founder%20%26%20MD-0B1220?style=flat-square&labelColor=111B2E&color=3B82F6" alt="Founder and Managing Director of DevCreations" />
+  <img src="https://img.shields.io/badge/Location-India-0B1220?style=flat-square&labelColor=111B2E&color=1F2D46" alt="Location: India" />
+</p>
+
+---
+
+### About Me
+
+I am **Debasisha Pattanayak**, a software engineer and technology entrepreneur with **16+ years of hands-on experience** building software solutions, web systems, and engineering-led businesses.
+
+I started professionally as a Senior Web Developer in 2010 and went on to found **DevCreations** and **CreateAgile Software LLP** in 2012. My work sits at the intersection of **software engineering, product development, user experience, and entrepreneurial leadership** — turning complex business requirements into reliable, maintainable, and scalable software.
+
+---
+
+### Leadership & Experience
+
+| Role | Organization | Period | Focus |
+| :--- | :--- | :--- | :--- |
+| **Founder & CEO** | **CreateAgile Software LLP** *(Bhubaneswar, Odisha, India)* | Sep 2012 – Present | Web design and development, creative strategy, user experience, and visual design |
+| **Founder & Managing Director** | **DevCreations** *(Charleston, SC Metro Area)* | Jun 2012 – Present | Leading an agile, multidisciplinary team focused on branding and product work |
+| **Sr. Web Developer** | **AuroIN LLC** | Mar 2010 – 2014 | Developing software and web solutions across a wide range of businesses |
+
+---
+
+### Featured Open-Source Work
+
+#### [`prospect-growth-audit`](https://github.com/debworks/prospect-growth-audit) &nbsp;`v5.0.0` · `MIT`
+
+An open-source, **zero-dependency** agent skill for technical SEO, AI search readiness, `Schema.org` JSON-LD validation, UI/UX, WCAG 2.2 AA basics, and CRO audits — featuring weekly regression monitoring, deterministic health scoring, and print-ready HTML reporting.
+
+- **Stack:** Python `3.11+` (standard library only — zero runtime dependencies), HTML/CSS, JSON-LD
+- **Engineering standards:** `ruff` linting, strict `mypy` type checks, 15 automated test modules, GitHub Actions CI, `SECURITY.md` threat model, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and structured `CHANGELOG.md`
+- **Repository:** [github.com/debworks/prospect-growth-audit](https://github.com/debworks/prospect-growth-audit)
+
+> *More public repositories and open-source tools will be featured here as they are prepared for public release.*
+
+---
+
+### Verified Technical Expertise
+
+*Listed strictly from verified public repository work. Additional platforms, frameworks, cloud, and database technologies will be expanded as more repositories go public.*
+
+| Domain | Technologies & Practices |
+| :--- | :--- |
+| **Languages & Runtime** | Python `3.11+` (standard library architecture), HTML, CSS, JSON / JSONL |
+| **Code Quality & Typing** | `ruff`, `mypy` (strict mode), automated unit testing |
+| **Web Standards & Audits** | Technical SEO, AI Search Readiness, `Schema.org` JSON-LD, WCAG 2.2 AA basics |
+| **CI/CD & Open Source** | GitHub Actions, Git, Semantic Versioning, `SECURITY.md` threat modeling, MIT licensing |
+| **Product & Leadership** | Technical leadership, agile team delivery, UX-aligned web engineering, product strategy |
+
+---
+
+### Current Focus
+
+- **Engineering & Product Leadership:** Guiding product delivery, web development, and design strategy through **CreateAgile Software LLP** and **DevCreations**.
+- **Open-Source Developer Tooling:** Maintaining and hardening [`prospect-growth-audit`](https://github.com/debworks/prospect-growth-audit) with honest scoring, deterministic audits, and zero-dependency engineering.
+- **Modern Web & AI Readiness:** Exploring practical standards for AI search access, structured data reliability, accessibility, and automated site-health regression monitoring.
+
+---
+
+### Profile Overview
+
+<p align="left">
+  <a href="https://github.com/debworks?tab=repositories">
+    <img src="https://img.shields.io/github/last-commit/debworks/prospect-growth-audit?style=flat-square&label=Latest%20Public%20Commit&labelColor=111B2E&color=2563EB" alt="Latest Public Commit" />
+  </a>
+  <a href="https://github.com/debworks/prospect-growth-audit/actions">
+    <img src="https://img.shields.io/github/actions/workflow/status/debworks/prospect-growth-audit/ci.yml?style=flat-square&label=CI%20Status&labelColor=111B2E&color=16A34A" alt="CI Status" />
+  </a>
+  <a href="https://github.com/debworks/prospect-growth-audit/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/debworks/prospect-growth-audit?style=flat-square&label=License&labelColor=111B2E&color=1F2D46" alt="MIT License" />
+  </a>
+</p>
+
+<!--
+  NOTE: Full GitHub Stats & Language cards (e.g., github-readme-stats) are
+  intentionally omitted while only 1 public repository is published so the
+  profile stays high-signal and credible. Enable them once 4-6 public repos are live.
+-->
+
+---
+
+### Let's Connect
+
+- **GitHub:** [github.com/debworks](https://github.com/debworks)
+
+*Open to conversations with founders, CTOs, engineering leaders, potential clients, and open-source collaborators.*
+
+---
+
+<p align="center">
+  <img src="./assets/dp-monogram.svg" alt="DP Monogram" width="44" />
+  <br />
+  <sub>Debasisha Pattanayak · Software Engineer &amp; Technology Entrepreneur</sub>
+</p>
