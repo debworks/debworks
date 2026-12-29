@@ -6,7 +6,7 @@
 
 I design, build, and scale web applications and eCommerce platforms. My work spans full-stack engineering, custom software development, WordPress, Shopify, and modern JavaScript and Python ecosystems. I combine hands-on engineering with product strategy and technical leadership to turn complex business requirements into dependable software.
 
-I started professionally as a Senior Web Developer in 2010 and founded **DevCreations** and **CreateAgile Software LLP** in 2012.
+I have been building production web software since 2010 (previously Sr. Web Developer at AuroIN LLC) and founded **DevCreations** and **CreateAgile Software LLP** in 2012.
 
 ### Current Focus
 
@@ -22,17 +22,19 @@ I started professionally as a Senior Web Developer in 2010 and founded **DevCrea
 [![CI](https://img.shields.io/github/actions/workflow/status/debworks/prospect-growth-audit/ci.yml?style=flat-square&labelColor=161B22&color=16A34A)](https://github.com/debworks/prospect-growth-audit/actions)
 [![License](https://img.shields.io/github/license/debworks/prospect-growth-audit?style=flat-square&labelColor=161B22&color=30363D)](https://github.com/debworks/prospect-growth-audit/blob/main/LICENSE)
 
-A zero-dependency Python agent skill for technical SEO, AI search readiness, `Schema.org` JSON-LD validation, accessibility, and CRO audits. Includes weekly drift monitoring, deterministic scoring, print-ready HTML reports, automated tests, strict `mypy` checks, and a `SECURITY.md` threat model.
+A zero-dependency Python agent skill for technical SEO, AI search readiness, `Schema.org` JSON-LD validation, accessibility, and CRO audits, with weekly drift monitoring, reproducible scoring, and printable HTML reports.
 
 ### Experience
 
 | Role | Company | Period |
 | :--- | :--- | :--- |
-| Founder & CEO | CreateAgile Software LLP (Bhubaneswar, Odisha, India) | Sep 2012 - Present |
-| Founder & Managing Director | DevCreations (Charleston, SC Metro Area) | Jun 2012 - Present |
+| Founder & CEO | CreateAgile Software LLP (Bhubaneswar, India) | Sep 2012 - Present |
+| Founder & Managing Director | DevCreations (Charleston, SC, US) | Jun 2012 - Present |
 | Sr. Web Developer | AuroIN LLC | Mar 2010 - 2014 |
 
 ### Technical Expertise
+
+Ecosystems and practices I have architected or shipped with across 16+ years of client and product work.
 
 | Category | Technologies & Expertise |
 | :--- | :--- |
@@ -40,7 +42,7 @@ A zero-dependency Python agent skill for technical SEO, AI search readiness, `Sc
 | Frontend Engineering | React, Next.js, Vue.js, Angular, Tailwind CSS, shadcn/ui, SASS |
 | Backend Engineering | Node.js, FastAPI, Django, Laravel, Ruby on Rails, REST APIs, GraphQL, OpenAPI |
 | AI & Agent Engineering | OpenAI API, Anthropic API, MCP, AI Agents, LangGraph, Pydantic AI, RAG, Vector Search, AI Evaluation |
-| E-Commerce & Commerce Architecture | Shopify, Shopify Hydrogen, Shopify APIs, WooCommerce, Magento, Headless Commerce, Subscription Systems |
+| eCommerce Platforms | Shopify, Shopify Hydrogen, Shopify APIs, WooCommerce, Magento, Headless Commerce, Subscription Systems |
 | CMS & Digital Experience | WordPress, WPGraphQL, Webflow, Headless CMS, Custom CMS Development |
 | Databases & Data Engineering | PostgreSQL, MySQL, MongoDB, Redis, pgvector, Prisma, Drizzle ORM |
 | Cloud & Infrastructure | AWS, Cloudflare, Docker, Kubernetes, Terraform, Nginx, Linux |
@@ -57,8 +59,3 @@ A zero-dependency Python agent skill for technical SEO, AI search readiness, `Sc
 - Secure-by-design application and API development.
 - Performance, accessibility, and reliability engineering.
 - Evidence-based technical decisions and documented architecture.
-
-### Connect
-
-- GitHub: [github.com/debworks](https://github.com/debworks)
-- Repositories: [github.com/debworks?tab=repositories](https://github.com/debworks?tab=repositories)
