@@ -19,6 +19,15 @@ I started professionally as a Senior Web Developer in 2010 and went on to found 
 
 ---
 
+### Engineering Principles
+
+- **Zero-Bloat Engineering** — Favor clean standards, minimal dependencies, and resilient architectures over fragile stacks.
+- **Product & Business Alignment** — Tie technical decisions directly to user experience, maintainability, and measurable business outcomes.
+- **Evidence Over Hype** — Rely on strict typing, automated tests, honest scoring, and verifiable engineering checks.
+- **Built for Teams to Own** — Deliver clear documentation, security baselines, and readable codebases that outlive any single release.
+
+---
+
 ### Leadership & Experience
 
 | Role | Organization | Period | Focus |
@@ -31,15 +40,31 @@ I started professionally as a Senior Web Developer in 2010 and went on to found 
 
 ### Featured Open-Source Work
 
-#### [`prospect-growth-audit`](https://github.com/debworks/prospect-growth-audit) &nbsp;`v5.0.0` · `MIT`
+#### [`prospect-growth-audit`](https://github.com/debworks/prospect-growth-audit)
+
+<p align="left">
+  <a href="https://github.com/debworks/prospect-growth-audit/releases">
+    <img src="https://img.shields.io/github/v/release/debworks/prospect-growth-audit?style=flat-square&label=Release&labelColor=111B2E&color=2563EB" alt="Latest Release" />
+  </a>
+  <a href="https://github.com/debworks/prospect-growth-audit/actions">
+    <img src="https://img.shields.io/github/actions/workflow/status/debworks/prospect-growth-audit/ci.yml?style=flat-square&label=CI&labelColor=111B2E&color=16A34A" alt="CI Status" />
+  </a>
+  <a href="https://github.com/debworks/prospect-growth-audit/commits/main">
+    <img src="https://img.shields.io/github/last-commit/debworks/prospect-growth-audit?style=flat-square&label=Updated&labelColor=111B2E&color=3B82F6" alt="Last Commit" />
+  </a>
+  <a href="https://github.com/debworks/prospect-growth-audit/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/debworks/prospect-growth-audit?style=flat-square&label=License&labelColor=111B2E&color=1F2D46" alt="MIT License" />
+  </a>
+  <img src="https://img.shields.io/badge/Dependencies-Zero-0B1220?style=flat-square&labelColor=111B2E&color=1F2D46" alt="Zero Runtime Dependencies" />
+</p>
 
 An open-source, **zero-dependency** agent skill for technical SEO, AI search readiness, `Schema.org` JSON-LD validation, UI/UX, WCAG 2.2 AA basics, and CRO audits — featuring weekly regression monitoring, deterministic health scoring, and print-ready HTML reporting.
 
-- **Stack:** Python `3.11+` (standard library only — zero runtime dependencies), HTML/CSS, JSON-LD
-- **Engineering standards:** `ruff` linting, strict `mypy` type checks, 15 automated test modules, GitHub Actions CI, `SECURITY.md` threat model, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and structured `CHANGELOG.md`
+- **Stack:** Python `3.11+` (standard library only — zero `pip` or `npm` runtime dependencies), HTML/CSS, JSON-LD
+- **Quality Bar:** `ruff` linting, strict `mypy` type checks, 15 automated test modules, GitHub Actions CI, `SECURITY.md` threat model, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and structured `CHANGELOG.md`
 - **Repository:** [github.com/debworks/prospect-growth-audit](https://github.com/debworks/prospect-growth-audit)
 
-> *More public repositories and open-source tools will be featured here as they are prepared for public release.*
+> *Additional public repositories and open-source tools will be featured here as they are prepared for release.*
 
 ---
 
@@ -65,26 +90,10 @@ An open-source, **zero-dependency** agent skill for technical SEO, AI search rea
 - **Open-Source Developer Tooling:** Maintaining and hardening [`prospect-growth-audit`](https://github.com/debworks/prospect-growth-audit) with honest scoring, deterministic audits, and zero-dependency engineering.
 - **Modern Web & AI Readiness:** Exploring practical standards for AI search access, structured data reliability, accessibility, and automated site-health regression monitoring.
 
----
-
-### Profile Overview
-
-<p align="left">
-  <a href="https://github.com/debworks?tab=repositories">
-    <img src="https://img.shields.io/github/last-commit/debworks/prospect-growth-audit?style=flat-square&label=Latest%20Public%20Commit&labelColor=111B2E&color=2563EB" alt="Latest Public Commit" />
-  </a>
-  <a href="https://github.com/debworks/prospect-growth-audit/actions">
-    <img src="https://img.shields.io/github/actions/workflow/status/debworks/prospect-growth-audit/ci.yml?style=flat-square&label=CI%20Status&labelColor=111B2E&color=16A34A" alt="CI Status" />
-  </a>
-  <a href="https://github.com/debworks/prospect-growth-audit/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/debworks/prospect-growth-audit?style=flat-square&label=License&labelColor=111B2E&color=1F2D46" alt="MIT License" />
-  </a>
-</p>
-
 <!--
-  NOTE: Full GitHub Stats & Language cards (e.g., github-readme-stats) are
+  NOTE: External GitHub stats/language widgets (e.g., github-readme-stats) are
   intentionally omitted while only 1 public repository is published so the
-  profile stays high-signal and credible. Enable them once 4-6 public repos are live.
+  profile remains high-signal and credible. Enable them once 4-6 public repos are live.
 -->
 
 ---
@@ -92,8 +101,9 @@ An open-source, **zero-dependency** agent skill for technical SEO, AI search rea
 ### Let's Connect
 
 - **GitHub:** [github.com/debworks](https://github.com/debworks)
+- **Open Source:** [View public repositories](https://github.com/debworks?tab=repositories)
 
-*Open to conversations with founders, CTOs, engineering leaders, potential clients, and open-source collaborators.*
+*Open to thoughtful conversations with founders, CTOs, engineering leaders, potential clients, and open-source collaborators.*
 
 ---
 
