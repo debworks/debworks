@@ -13,28 +13,45 @@
 
 ### About Me
 
-I am **Debasisha Pattanayak**, a software engineer and technology entrepreneur with **16+ years of hands-on experience** building software solutions, web systems, and engineering-led businesses.
+I design, build, and scale web applications and eCommerce platforms. My work spans full-stack engineering, custom software development, WordPress, Shopify, and modern JavaScript and Python ecosystems. I combine hands-on engineering with product strategy and technical leadership to turn complex business requirements into dependable software.
 
-I started professionally as a Senior Web Developer in 2010 and went on to found **DevCreations** and **CreateAgile Software LLP** in 2012. My work sits at the intersection of **full-stack software engineering, e-commerce platforms, product development, and entrepreneurial leadership** — turning complex business requirements into reliable, maintainable, and scalable software.
+With **16+ years** of software engineering experience — starting as a Senior Web Developer in 2010 and founding **DevCreations** and **CreateAgile Software LLP** in 2012 — I focus on building systems that stay reliable under real production workloads.
+
+<br />
+
+<p align="center">
+  <img src="./assets/pillars.svg" alt="Three Core Focus Areas: AI-powered applications, agentic workflows, and developer tooling; Scalable SaaS platforms, modern backend architecture, and cloud infrastructure; Headless commerce, Shopify integrations, and enterprise eCommerce solutions" width="100%" />
+</p>
+
+---
+
+### Technical Expertise
+
+| Category | Technologies & Expertise |
+| :--- | :--- |
+| **Programming Languages** | TypeScript · JavaScript · Python · PHP · Go · Ruby · SQL · HTML5 · CSS3 |
+| **Frontend Engineering** | React · Next.js · Vue.js · Angular · Tailwind CSS · shadcn/ui · SASS |
+| **Backend Engineering** | Node.js · FastAPI · Django · Laravel · Ruby on Rails · REST APIs · GraphQL · OpenAPI |
+| **AI & Agent Engineering** | OpenAI API · Anthropic API · MCP · AI Agents · LangGraph · Pydantic AI · RAG · Vector Search · AI Evaluation |
+| **E-Commerce & Commerce Architecture** | Shopify · Shopify Hydrogen · Shopify APIs · WooCommerce · Magento · Headless Commerce · Subscription Systems |
+| **CMS & Digital Experience** | WordPress · WPGraphQL · Webflow · Headless CMS · Custom CMS Development |
+| **Databases & Data Engineering** | PostgreSQL · MySQL · MongoDB · Redis · pgvector · Prisma · Drizzle ORM |
+| **Cloud & Infrastructure** | AWS · Cloudflare · Docker · Kubernetes · Terraform · Nginx · Linux |
+| **DevOps & CI/CD** | GitHub Actions · Automated Deployment · Infrastructure as Code · Release Automation |
+| **Testing & Quality Engineering** | Playwright · Vitest · Pytest · Unit Testing · Integration Testing · End-to-End Testing · Static Analysis |
+| **Observability & Reliability** | OpenTelemetry · Prometheus · Grafana · Structured Logging · Performance Monitoring |
+| **Security & Architecture** | OAuth 2.0 · OIDC · RBAC · OWASP · Secure API Design · Multi-Tenant Architecture · Event-Driven Systems |
+| **Engineering & Product Leadership** | Software Architecture · Technical Strategy · Product Development · System Design · Agile Delivery |
 
 ---
 
 ### Engineering Principles
 
-- **Zero-Bloat Engineering** — Favor clean standards, minimal dependencies, and resilient architectures over fragile stacks.
-- **Product & Business Alignment** — Tie technical decisions directly to user experience, maintainability, and measurable business outcomes.
-- **Evidence Over Hype** — Rely on strict typing, automated tests, honest scoring, and verifiable engineering checks.
-- **Built for Teams to Own** — Deliver clear documentation, security baselines, and readable codebases that outlive any single release.
-
----
-
-### Leadership & Experience
-
-| Role | Organization | Period | Focus |
-| :--- | :--- | :--- | :--- |
-| **Founder & CEO** | **CreateAgile Software LLP** *(Bhubaneswar, Odisha, India)* | Sep 2012 – Present | Web design and development, creative strategy, user experience, and visual design |
-| **Founder & Managing Director** | **DevCreations** *(Charleston, SC Metro Area)* | Jun 2012 – Present | Leading an agile, multidisciplinary team focused on branding and product work |
-| **Sr. Web Developer** | **AuroIN LLC** | Mar 2010 – 2014 | Developing software and web solutions across a wide range of businesses |
+- **Production-oriented architecture and maintainable codebases.**
+- **Type safety, automated testing, and continuous integration.**
+- **Secure-by-design application and API development.**
+- **Performance, accessibility, and reliability engineering.**
+- **Evidence-based technical decisions and documented architecture.**
 
 ---
 
@@ -58,37 +75,31 @@ I started professionally as a Senior Web Developer in 2010 and went on to found 
   <img src="https://img.shields.io/badge/Dependencies-Zero-0B1220?style=flat-square&labelColor=111B2E&color=1F2D46" alt="Zero Runtime Dependencies" />
 </p>
 
-An open-source, **zero-dependency** agent skill for technical SEO, AI search readiness, `Schema.org` JSON-LD validation, UI/UX, WCAG 2.2 AA basics, and CRO audits — featuring weekly regression monitoring, deterministic health scoring, and print-ready HTML reporting.
+An open-source, **zero-dependency** agent skill for technical SEO, AI search readiness, `Schema.org` JSON-LD validation, UI/UX, WCAG accessibility basics, and CRO audits — featuring weekly regression monitoring, deterministic health scoring, and print-ready HTML reporting.
 
-- **Stack:** Python `3.11+` (standard library only — zero `pip` or `npm` runtime dependencies), HTML/CSS, JSON-LD
-- **Quality Bar:** `ruff` linting, strict `mypy` type checks, 15 automated test modules, GitHub Actions CI, `SECURITY.md` threat model, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and structured `CHANGELOG.md`
+- **Stack:** Python (standard library only — zero runtime dependencies), HTML, CSS, JSON-LD
+- **Quality Bar:** `ruff` linting, strict `mypy` type checks, automated test suite, GitHub Actions CI, `SECURITY.md` threat model, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and structured `CHANGELOG.md`
 - **Repository:** [github.com/debworks/prospect-growth-audit](https://github.com/debworks/prospect-growth-audit)
 
 > *Additional public repositories and open-source tools will be featured here as they are prepared for release.*
 
 ---
 
-### Technical Expertise
+### Leadership & Experience
 
-| Category | Technologies & Practices |
-| :--- | :--- |
-| **Programming Languages** | JavaScript · PHP · Ruby · Python `3.11+` · HTML5 · CSS3 *(LESS / SASS)* |
-| **Frontend Development** | React.js · Next.js · Vue.js · Angular.js · Bootstrap |
-| **Backend Development** | Node.js · Laravel *(PHP)* · Ruby on Rails · Django *(Python)* |
-| **E-Commerce & CMS** | WordPress · WooCommerce · Shopify |
-| **Databases** | MySQL · PostgreSQL · MongoDB |
-| **Architecture & Engineering** | PWA · SSR · RESTful API Design · Technical SEO · AI Search Readiness · `Schema.org` JSON-LD · WCAG 2.2 AA basics |
-| **DevOps & Containerization** | Docker · Kubernetes · GitHub Actions · Git |
-| **Code Quality & Governance** | `ruff` · `mypy` *(strict mode)* · Automated Unit Testing · Semantic Versioning · `SECURITY.md` Threat Modeling |
-| **Leadership & Delivery** | Technical Leadership · Product Strategy · Agile Team Delivery · UX-Aligned Web Engineering |
+| Role | Organization | Period | Focus |
+| :--- | :--- | :--- | :--- |
+| **Founder & CEO** | **CreateAgile Software LLP** *(Bhubaneswar, Odisha, India)* | Sep 2012 – Present | Web design and development, creative strategy, user experience, and visual design |
+| **Founder & Managing Director** | **DevCreations** *(Charleston, SC Metro Area)* | Jun 2012 – Present | Leading an agile, multidisciplinary team focused on branding and product work |
+| **Sr. Web Developer** | **AuroIN LLC** | Mar 2010 – 2014 | Developing software and web solutions across a wide range of businesses |
 
 ---
 
 ### Current Focus
 
-- **Engineering & Product Leadership:** Guiding product delivery, web development, and design strategy through **CreateAgile Software LLP** and **DevCreations**.
-- **Open-Source Developer Tooling:** Maintaining and hardening [`prospect-growth-audit`](https://github.com/debworks/prospect-growth-audit) with honest scoring, deterministic audits, and zero-dependency engineering.
-- **Modern Web & AI Readiness:** Exploring practical standards for AI search access, structured data reliability, accessibility, and automated site-health regression monitoring.
+- AI-powered applications, agentic workflows, and developer tooling.
+- Scalable SaaS platforms, modern backend architecture, and cloud infrastructure.
+- Headless commerce, Shopify integrations, and enterprise eCommerce solutions.
 
 <!--
   NOTE: External GitHub stats/language widgets (e.g., github-readme-stats) are
