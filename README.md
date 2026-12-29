@@ -15,7 +15,7 @@
 
 I am **Debasisha Pattanayak**, a software engineer and technology entrepreneur with **16+ years of hands-on experience** building software solutions, web systems, and engineering-led businesses.
 
-I started professionally as a Senior Web Developer in 2010 and went on to found **DevCreations** and **CreateAgile Software LLP** in 2012. My work sits at the intersection of **software engineering, product development, user experience, and entrepreneurial leadership** — turning complex business requirements into reliable, maintainable, and scalable software.
+I started professionally as a Senior Web Developer in 2010 and went on to found **DevCreations** and **CreateAgile Software LLP** in 2012. My work sits at the intersection of **full-stack software engineering, e-commerce platforms, product development, and entrepreneurial leadership** — turning complex business requirements into reliable, maintainable, and scalable software.
 
 ---
 
@@ -43,17 +43,19 @@ An open-source, **zero-dependency** agent skill for technical SEO, AI search rea
 
 ---
 
-### Verified Technical Expertise
+### Technical Expertise
 
-*Listed strictly from verified public repository work. Additional platforms, frameworks, cloud, and database technologies will be expanded as more repositories go public.*
-
-| Domain | Technologies & Practices |
+| Category | Technologies & Practices |
 | :--- | :--- |
-| **Languages & Runtime** | Python `3.11+` (standard library architecture), HTML, CSS, JSON / JSONL |
-| **Code Quality & Typing** | `ruff`, `mypy` (strict mode), automated unit testing |
-| **Web Standards & Audits** | Technical SEO, AI Search Readiness, `Schema.org` JSON-LD, WCAG 2.2 AA basics |
-| **CI/CD & Open Source** | GitHub Actions, Git, Semantic Versioning, `SECURITY.md` threat modeling, MIT licensing |
-| **Product & Leadership** | Technical leadership, agile team delivery, UX-aligned web engineering, product strategy |
+| **Programming Languages** | JavaScript · PHP · Ruby · Python `3.11+` · HTML5 · CSS3 *(LESS / SASS)* |
+| **Frontend Development** | React.js · Next.js · Vue.js · Angular.js · Bootstrap |
+| **Backend Development** | Node.js · Laravel *(PHP)* · Ruby on Rails · Django *(Python)* |
+| **E-Commerce & CMS** | WordPress · WooCommerce · Shopify |
+| **Databases** | MySQL · PostgreSQL · MongoDB |
+| **Architecture & Engineering** | PWA · SSR · RESTful API Design · Technical SEO · AI Search Readiness · `Schema.org` JSON-LD · WCAG 2.2 AA basics |
+| **DevOps & Containerization** | Docker · Kubernetes · GitHub Actions · Git |
+| **Code Quality & Governance** | `ruff` · `mypy` *(strict mode)* · Automated Unit Testing · Semantic Versioning · `SECURITY.md` Threat Modeling |
+| **Leadership & Delivery** | Technical Leadership · Product Strategy · Agile Team Delivery · UX-Aligned Web Engineering |
 
 ---
 
