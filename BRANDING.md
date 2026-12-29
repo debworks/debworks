@@ -41,8 +41,7 @@ Reference sheet for keeping GitHub, personal websites, portfolios, and professio
 
 | File | Dimensions | Purpose |
 | :--- | :--- | :--- |
-| `assets/banner.svg` | `1200 × 300` | Profile README hero banner (crisp vector SVG) |
-| `assets/pillars.svg` | `1200 × 220` | Three-column focus-area architectural card strip |
+| `assets/banner.svg` | `1200 × 220` | Minimal flat dark header for profile README |
 | `assets/dp-monogram.svg` | `256 × 256` | Standalone DP monogram (dark theme) |
 | `assets/dp-monogram-light.svg` | `256 × 256` | Standalone DP monogram (light theme / decks / docs) |
 | `assets/dp-monogram.png` | `512 × 512` | Raster export used as GitHub avatar |

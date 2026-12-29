@@ -1,86 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Debasisha Pattanayak — Software Engineer, Technology Entrepreneur, Founder">
-  <defs>
-    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B1220"/>
-      <stop offset="55%" stop-color="#0E1729"/>
-      <stop offset="100%" stop-color="#0A111F"/>
-    </linearGradient>
-    <radialGradient id="orb1" cx="0.16" cy="0.5" r="0.45">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orb2" cx="0.92" cy="0.18" r="0.42">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="pGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#60A5FA"/>
-      <stop offset="100%" stop-color="#2563EB"/>
-    </linearGradient>
-    <linearGradient id="ruleGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#3B82F6"/>
-      <stop offset="65%" stop-color="#3B82F6" stop-opacity="0.2"/>
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E2D4A" stroke-width="0.7" opacity="0.45"/>
-    </pattern>
-    <linearGradient id="gridFade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/>
-      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.85"/>
-    </linearGradient>
-    <mask id="gridMask">
-      <rect width="1200" height="300" fill="url(#gridFade)"/>
-    </mask>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Debasisha Pattanayak — Software engineer and founder">
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Flat, understated dark slate surface -->
+    <rect width="1200" height="220" rx="12" fill="#0D1117"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="11.25" fill="none" stroke="#21262D" stroke-width="1.5"/>
 
-  <!-- Background -->
-  <rect width="1200" height="300" rx="16" fill="url(#canvas)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#grid)" mask="url(#gridMask)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#orb1)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#orb2)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.25" fill="none" stroke="#1E2D4A" stroke-width="1.5"/>
+    <!-- DP Monogram (flat, crisp, no glow) -->
+    <g transform="translate(56, 54) scale(0.4375)">
+      <rect x="4" y="4" width="248" height="248" rx="48" fill="#111827" stroke="#2D3748" stroke-width="3"/>
+      <path fill="#F0F6FC" fill-rule="evenodd"
+        d="M46 72 H76 A56 56 0 0 1 76 184 H46 Z
+           M64 90 V166 H76 A38 38 0 0 0 76 90 Z"/>
+      <path fill="#3B82F6" fill-rule="evenodd"
+        d="M144 72 H178 A34 34 0 0 1 178 140 H162 V184 H144 Z
+           M162 90 V122 H178 A16 16 0 0 0 178 90 Z"/>
+      <rect x="192" y="166" width="18" height="18" rx="4" fill="#60A5FA"/>
+    </g>
 
-  <!-- Top subtle accent bar -->
-  <rect x="64" y="0" width="180" height="2.5" rx="1.25" fill="url(#pGrad)"/>
-
-  <!-- Left DP Monogram tile -->
-  <g transform="translate(64, 72) scale(0.609375)">
-    <rect x="4" y="4" width="248" height="248" rx="52" fill="#0F1A30" stroke="#283C5F" stroke-width="3"/>
-    <path fill="#F1F5F9" fill-rule="evenodd"
-      d="M46 72 H76 A56 56 0 0 1 76 184 H46 Z
-         M64 90 V166 H76 A38 38 0 0 0 76 90 Z"/>
-    <path fill="url(#pGrad)" fill-rule="evenodd"
-      d="M144 72 H178 A34 34 0 0 1 178 140 H162 V184 H144 Z
-         M162 90 V122 H178 A16 16 0 0 0 178 90 Z"/>
-    <rect x="192" y="166" width="18" height="18" rx="4" fill="#60A5FA"/>
-  </g>
-
-  <!-- Subtle vertical divider -->
-  <line x1="258" y1="84" x2="258" y2="216" stroke="#243554" stroke-width="1.2"/>
-
-  <!-- Main Typography -->
-  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
-    <!-- Eyebrow label -->
-    <text x="294" y="96" font-size="12.5" font-weight="600" letter-spacing="2.6" fill="#60A5FA">FOUNDER  ·  SOFTWARE ENGINEER  ·  TECHNOLOGY ENTREPRENEUR</text>
-
-    <!-- Name -->
-    <text x="292" y="152" font-size="48" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">Debasisha Pattanayak</text>
-
-    <!-- Accent hairline -->
-    <rect x="294" y="170" width="460" height="2" rx="1" fill="url(#ruleGrad)"/>
-
-    <!-- Subtitle -->
-    <text x="294" y="203" font-size="18" font-weight="400" fill="#CBD5E1">Designing and scaling web applications, eCommerce platforms, and AI systems.</text>
-
-    <!-- Roles footer line -->
-    <text x="294" y="232" font-size="13.5" font-weight="500" fill="#8EA2C0">CreateAgile Software LLP (Founder &amp; CEO)   ·   DevCreations (Founder &amp; MD)   ·   India</text>
-  </g>
-
-  <!-- Minimal architectural corner bracket on right -->
-  <g stroke="#2B426B" stroke-width="1.5" fill="none" opacity="0.8">
-    <path d="M1116 40 H1148 V72"/>
-    <path d="M1116 260 H1148 V228"/>
+    <!-- Quiet typography -->
+    <text x="198" y="102" font-size="38" font-weight="600" letter-spacing="-0.6" fill="#F0F6FC">Debasisha Pattanayak</text>
+    <text x="199" y="136" font-size="17" font-weight="400" fill="#8B949E">Software engineer and founder. Web platforms, eCommerce, and AI systems.</text>
+    <text x="199" y="162" font-size="13.5" font-weight="400" fill="#6E7681">CreateAgile Software LLP  ·  DevCreations  ·  Bhubaneswar, India</text>
   </g>
 </svg>
