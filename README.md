@@ -8,6 +8,8 @@ I design, build, and scale web applications and eCommerce platforms. My work spa
 
 I have been building production web software since 2010 (previously Sr. Web Developer at AuroIN LLC) and founded **DevCreations** and **CreateAgile Software LLP** in 2012.
 
+Website: [debworks.github.io](https://debworks.github.io)
+
 ### Current Focus
 
 - AI-powered applications, agentic workflows, and developer tooling.
